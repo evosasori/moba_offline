@@ -1,0 +1,129 @@
+[
+  {
+    "id": "common",
+    "name": "Common Emblem",
+    "desc": "Balanced hybrid regeneration and adaptive offense.",
+    "color": "#A3B1C6",
+    "base_stats": { "max_hp": 275, "phys_atk": 12, "magic_pwr": 15, "armor": 6, "move_spd": 0.2, "atk_spd": 0.05, "cdr": 0.04 },
+    "talents": {
+      "tier1": [
+        { "id": "thrill", "name": "Thrill", "desc": "+16 Adaptive Attack" },
+        { "id": "vitality", "name": "Vitality", "desc": "+225 Max HP" },
+        { "id": "agility", "name": "Agility", "desc": "+4% Movement Speed" }
+      ],
+      "tier2": [
+        { "id": "seasoned_hunter", "name": "Seasoned Hunter", "desc": "+15% Jungle & Boss Damage" },
+        { "id": "tenacity", "name": "Tenacity", "desc": "+15 Armor when HP < 50%" }
+      ],
+      "tier3": [
+        { "id": "impure_rage", "name": "Impure Rage", "desc": "Skills restore Mana and deal bonus burn damage" },
+        { "id": "concussive_blast", "name": "Concussive Blast", "desc": "Periodically triggers AoE Max-HP shockwave" }
+      ]
+    }
+  },
+  {
+    "id": "tank",
+    "name": "Tank Emblem",
+    "desc": "Maximum durability, frontline crowd resistance, and regen.",
+    "color": "#4B86D6",
+    "base_stats": { "max_hp": 500, "phys_atk": 0, "magic_pwr": 0, "armor": 14, "move_spd": 0.15, "atk_spd": 0.0, "cdr": 0.05 },
+    "talents": {
+      "tier1": [
+        { "id": "vitality", "name": "Vitality", "desc": "+225 Max HP" },
+        { "id": "firmness", "name": "Firmness", "desc": "+10 Armor & Magic Resist" }
+      ],
+      "tier2": [
+        { "id": "tenacity", "name": "Tenacity", "desc": "+15 Armor when HP < 50%" },
+        { "id": "pull_yourself", "name": "Pull Yourself Together", "desc": "-15% Battle Spell Cooldown" }
+      ],
+      "tier3": [
+        { "id": "concussive_blast", "name": "Concussive Blast", "desc": "Periodically triggers AoE Max-HP shockwave" },
+        { "id": "brave_smite", "name": "Brave Smite", "desc": "Skill hits recover 5% Max HP" }
+      ]
+    }
+  },
+  {
+    "id": "fighter",
+    "name": "Fighter Emblem",
+    "desc": "Sustained skirmish power, hybrid defense, and spell vamp.",
+    "color": "#D95D39",
+    "base_stats": { "max_hp": 300, "phys_atk": 22, "magic_pwr": 0, "armor": 10, "move_spd": 0.2, "atk_spd": 0.06, "cdr": 0.05 },
+    "talents": {
+      "tier1": [
+        { "id": "thrill", "name": "Thrill", "desc": "+16 Adaptive Attack" },
+        { "id": "rupture", "name": "Rupture", "desc": "+8 Armor Penetration" }
+      ],
+      "tier2": [
+        { "id": "festival_blood", "name": "Festival of Blood", "desc": "+8% Lifesteal & Spell Vamp" },
+        { "id": "tenacity", "name": "Tenacity", "desc": "+15 Armor when HP < 50%" }
+      ],
+      "tier3": [
+        { "id": "brave_smite", "name": "Brave Smite", "desc": "Skill hits recover 5% Max HP" },
+        { "id": "war_cry", "name": "War Cry", "desc": "Every 3 hits increases all damage by 8%" }
+      ]
+    }
+  },
+  {
+    "id": "mage",
+    "name": "Mage Emblem",
+    "desc": "High Magic Power, Cooldown Reduction, and burst penetration.",
+    "color": "#8E63F2",
+    "base_stats": { "max_hp": 150, "phys_atk": 0, "magic_pwr": 38, "armor": 4, "move_spd": 0.25, "atk_spd": 0.0, "cdr": 0.08 },
+    "talents": {
+      "tier1": [
+        { "id": "inspire_t1", "name": "Inspire", "desc": "+5% Cooldown Reduction" },
+        { "id": "agility", "name": "Agility", "desc": "+4% Movement Speed" }
+      ],
+      "tier2": [
+        { "id": "bargain_hunter", "name": "Bargain Hunter", "desc": "Items cost 5% less Gold" },
+        { "id": "weapons_master", "name": "Weapons Master", "desc": "+5% Bonus Magic Power from items" }
+      ],
+      "tier3": [
+        { "id": "lethal_ignition", "name": "Lethal Ignition", "desc": "Multi-hit bursts scorch target for bonus damage" },
+        { "id": "impure_rage", "name": "Impure Rage", "desc": "Skills restore Mana and deal bonus damage" }
+      ]
+    }
+  },
+  {
+    "id": "marksman",
+    "name": "Marksman Emblem",
+    "desc": "Attack Speed, Physical Attack, and sustained late-game DPS.",
+    "color": "#E6B84C",
+    "base_stats": { "max_hp": 140, "phys_atk": 20, "magic_pwr": 0, "armor": 4, "move_spd": 0.25, "atk_spd": 0.16, "cdr": 0.0 },
+    "talents": {
+      "tier1": [
+        { "id": "swift_t1", "name": "Swift", "desc": "+10% Attack Speed" },
+        { "id": "fatal_t1", "name": "Fatal", "desc": "+12 Physical Attack" }
+      ],
+      "tier2": [
+        { "id": "weapons_master", "name": "Weapons Master", "desc": "+5% Bonus Attack from items" },
+        { "id": "tenacity", "name": "Tenacity", "desc": "+15 Armor when HP < 50%" }
+      ],
+      "tier3": [
+        { "id": "weakness_finder", "name": "Weakness Finder", "desc": "Basic attacks briefly slow target by 30%" },
+        { "id": "quantum_charge", "name": "Quantum Charge", "desc": "Basic attacks grant burst Move Speed & small heal" }
+      ]
+    }
+  },
+  {
+    "id": "assassin",
+    "name": "Assassin Emblem",
+    "desc": "High Mobility, Physical Burst, and ambush penetration.",
+    "color": "#C93B6B",
+    "base_stats": { "max_hp": 160, "phys_atk": 26, "magic_pwr": 0, "armor": 5, "move_spd": 0.35, "atk_spd": 0.06, "cdr": 0.05 },
+    "talents": {
+      "tier1": [
+        { "id": "rupture", "name": "Rupture", "desc": "+8 Armor Penetration" },
+        { "id": "agility", "name": "Agility", "desc": "+4% Movement Speed" }
+      ],
+      "tier2": [
+        { "id": "seasoned_hunter", "name": "Seasoned Hunter", "desc": "+15% Jungle & Boss Damage" },
+        { "id": "master_assassin", "name": "Master Assassin", "desc": "+7% Damage to isolated heroes" }
+      ],
+      "tier3": [
+        { "id": "killing_spree", "name": "Killing Spree", "desc": "Hero kills restore 15% HP & boost Speed" },
+        { "id": "lethal_ignition", "name": "Lethal Ignition", "desc": "Combo bursts deal bonus adaptive damage" }
+      ]
+    }
+  }
+]

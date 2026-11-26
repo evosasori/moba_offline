@@ -1,0 +1,182 @@
+[
+  {
+    "id": "berserker_edge",
+    "name": "Berserker Edge",
+    "category": "Attack",
+    "cost": 2250,
+    "stats": { "phys_atk": 80, "magic_pwr": 0, "max_hp": 0, "armor": 0, "move_spd": 0, "atk_spd": 0.25, "cdr": 0.0, "lifesteal": 0.0 },
+    "passive_name": "Fatal Strike",
+    "passive_desc": "+25% Attack Speed and amplified physical hits.",
+    "icon_color": "#E05A47"
+  },
+  {
+    "id": "blood_cleaver",
+    "name": "Blood Cleaver",
+    "category": "Attack",
+    "cost": 2100,
+    "stats": { "phys_atk": 65, "magic_pwr": 0, "max_hp": 250, "armor": 0, "move_spd": 0, "atk_spd": 0.0, "cdr": 0.10, "lifesteal": 0.18 },
+    "passive_name": "Bloodthirst",
+    "passive_desc": "Grants 18% Physical Lifesteal and 10% Cooldown Reduction.",
+    "icon_color": "#C93B4B"
+  },
+  {
+    "id": "sky_breaker",
+    "name": "Sky Breaker",
+    "category": "Attack",
+    "cost": 2400,
+    "stats": { "phys_atk": 95, "magic_pwr": 0, "max_hp": 0, "armor": 0, "move_spd": 0.3, "atk_spd": 0.10, "cdr": 0.0, "lifesteal": 0.0 },
+    "passive_name": "Executioner",
+    "passive_desc": "Heavy physical burst and +0.3 movement speed.",
+    "icon_color": "#F28D35"
+  },
+  {
+    "id": "wind_scarlet",
+    "name": "Scarlet Phantom",
+    "category": "Attack",
+    "cost": 1950,
+    "stats": { "phys_atk": 45, "magic_pwr": 0, "max_hp": 0, "armor": 0, "move_spd": 0.35, "atk_spd": 0.40, "cdr": 0.0, "lifesteal": 0.08 },
+    "passive_name": "Gale Rapid",
+    "passive_desc": "Boosts Attack Speed by +40% and Movement Speed.",
+    "icon_color": "#E8B84B"
+  },
+  {
+    "id": "astral_codex",
+    "name": "Astral Codex",
+    "category": "Magic",
+    "cost": 2350,
+    "stats": { "phys_atk": 0, "magic_pwr": 120, "max_hp": 200, "armor": 0, "move_spd": 0, "atk_spd": 0.0, "cdr": 0.10, "lifesteal": 0.0 },
+    "passive_name": "Arcane Mastery",
+    "passive_desc": "Amplifies total Magic Power significantly.",
+    "icon_color": "#8E63F2"
+  },
+  {
+    "id": "frost_scepter",
+    "name": "Frost Scepter",
+    "category": "Magic",
+    "cost": 2150,
+    "stats": { "phys_atk": 0, "magic_pwr": 85, "max_hp": 350, "armor": 0, "move_spd": 0.25, "atk_spd": 0.0, "cdr": 0.10, "lifesteal": 0.12 },
+    "passive_name": "Chill Touch",
+    "passive_desc": "Adds Magic Lifesteal and slows hit foes briefly.",
+    "icon_color": "#4DC8F0"
+  },
+  {
+    "id": "void_crystal",
+    "name": "Void Crystal",
+    "category": "Magic",
+    "cost": 2050,
+    "stats": { "phys_atk": 0, "magic_pwr": 100, "max_hp": 0, "armor": 0, "move_spd": 0, "atk_spd": 0.0, "cdr": 0.15, "lifesteal": 0.0 },
+    "passive_name": "Spell Echo",
+    "passive_desc": "High Magic Power with 15% Cooldown Reduction.",
+    "icon_color": "#A64DFF"
+  },
+  {
+    "id": "aegis_plate",
+    "name": "Aegis Plate",
+    "category": "Defense",
+    "cost": 2050,
+    "stats": { "phys_atk": 0, "magic_pwr": 0, "max_hp": 850, "armor": 42, "move_spd": 0, "atk_spd": 0.0, "cdr": 0.10, "lifesteal": 0.0 },
+    "passive_name": "Steel Fortress",
+    "passive_desc": "Massive Armor and Max HP for frontline survival.",
+    "icon_color": "#4B86D6"
+  },
+  {
+    "id": "radiant_mantle",
+    "name": "Radiant Mantle",
+    "category": "Defense",
+    "cost": 1950,
+    "stats": { "phys_atk": 0, "magic_pwr": 0, "max_hp": 950, "armor": 24, "move_spd": 0, "atk_spd": 0.0, "cdr": 0.05, "lifesteal": 0.0 },
+    "passive_name": "Warding Aura",
+    "passive_desc": "Strong resistance and high Max HP pool.",
+    "icon_color": "#38B6A8"
+  },
+  {
+    "id": "immortal_core",
+    "name": "Immortal Core",
+    "category": "Defense",
+    "cost": 2200,
+    "stats": { "phys_atk": 0, "magic_pwr": 0, "max_hp": 800, "armor": 32, "move_spd": 0, "atk_spd": 0.0, "cdr": 0.0, "lifesteal": 0.0 },
+    "passive_name": "Resilience",
+    "passive_desc": "Protects carrier with high durability in late game.",
+    "icon_color": "#E6C75A"
+  },
+  {
+    "id": "guardian_crest",
+    "name": "Guardian Crest",
+    "category": "Defense",
+    "cost": 2300,
+    "stats": { "phys_atk": 0, "magic_pwr": 0, "max_hp": 1200, "armor": 22, "move_spd": 0.2, "atk_spd": 0.0, "cdr": 0.0, "lifesteal": 0.0 },
+    "passive_name": "Regeneration",
+    "passive_desc": "Restores 1.5% Max HP per second out of combat.",
+    "icon_color": "#4BD47A"
+  },
+  {
+    "id": "warrior_boots",
+    "name": "Warrior Boots",
+    "category": "Movement",
+    "cost": 720,
+    "stats": { "phys_atk": 0, "magic_pwr": 0, "max_hp": 120, "armor": 18, "move_spd": 1.1, "atk_spd": 0.0, "cdr": 0.0, "lifesteal": 0.0 },
+    "passive_name": "Iron March",
+    "passive_desc": "+1.1 Movement Speed and Physical Armor.",
+    "icon_color": "#7D95B5"
+  },
+  {
+    "id": "tough_greaves",
+    "name": "Tough Greaves",
+    "category": "Movement",
+    "cost": 700,
+    "stats": { "phys_atk": 0, "magic_pwr": 0, "max_hp": 220, "armor": 12, "move_spd": 1.1, "atk_spd": 0.0, "cdr": 0.0, "lifesteal": 0.0 },
+    "passive_name": "Fortitude",
+    "passive_desc": "+1.1 Movement Speed and reduces crowd control duration.",
+    "icon_color": "#5DA8B8"
+  },
+  {
+    "id": "arcane_boots",
+    "name": "Arcane Boots",
+    "category": "Movement",
+    "cost": 720,
+    "stats": { "phys_atk": 0, "magic_pwr": 25, "max_hp": 0, "armor": 0, "move_spd": 1.1, "atk_spd": 0.0, "cdr": 0.10, "lifesteal": 0.0 },
+    "passive_name": "Spell Stride",
+    "passive_desc": "+1.1 Movement Speed and +10% Cooldown Reduction.",
+    "icon_color": "#9B72F2"
+  },
+  {
+    "id": "swift_boots",
+    "name": "Swift Boots",
+    "category": "Movement",
+    "cost": 710,
+    "stats": { "phys_atk": 12, "magic_pwr": 0, "max_hp": 0, "armor": 0, "move_spd": 1.15, "atk_spd": 0.18, "cdr": 0.0, "lifesteal": 0.0 },
+    "passive_name": "Quickstep",
+    "passive_desc": "+1.15 Movement Speed and +18% Attack Speed.",
+    "icon_color": "#E6B84C"
+  },
+  {
+    "id": "jungle_talon",
+    "name": "Hunter Talon",
+    "category": "Jungle",
+    "cost": 1650,
+    "stats": { "phys_atk": 50, "magic_pwr": 0, "max_hp": 200, "armor": 0, "move_spd": 0.4, "atk_spd": 0.20, "cdr": 0.10, "lifesteal": 0.10 },
+    "passive_name": "Beast Bane",
+    "passive_desc": "Deals +35% bonus damage to Jungle Creeps.",
+    "icon_color": "#C44DF2"
+  },
+  {
+    "id": "jungle_blade",
+    "name": "Ice Hunter Blade",
+    "category": "Jungle",
+    "cost": 1650,
+    "stats": { "phys_atk": 35, "magic_pwr": 45, "max_hp": 250, "armor": 0, "move_spd": 0.45, "atk_spd": 0.10, "cdr": 0.10, "lifesteal": 0.10 },
+    "passive_name": "Chilling Hunt",
+    "passive_desc": "Bonus jungle clear speed and movement boost.",
+    "icon_color": "#3CB5E6"
+  },
+  {
+    "id": "roam_blessing",
+    "name": "Valor Favor",
+    "category": "Roam",
+    "cost": 1500,
+    "stats": { "phys_atk": 0, "magic_pwr": 0, "max_hp": 600, "armor": 20, "move_spd": 0.5, "atk_spd": 0.0, "cdr": 0.15, "lifesteal": 0.0 },
+    "passive_name": "Devotion",
+    "passive_desc": "Passive gold trickle and durability aura for Roamers.",
+    "icon_color": "#F0C850"
+  }
+]

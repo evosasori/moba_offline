@@ -1,0 +1,50 @@
+[
+  {
+    "id": "execute",
+    "name": "Execute",
+    "cooldown": 35.0,
+    "desc": "Deals 240 + 14% of enemy missing HP as True Damage to a nearby foe.",
+    "effect_type": "execute",
+    "icon_color": "#E04F5F"
+  },
+  {
+    "id": "retribution",
+    "name": "Retribution",
+    "cooldown": 25.0,
+    "desc": "Deals massive True Damage to nearby Jungle Creeps or Minions and slows target enemy hero.",
+    "effect_type": "retribution",
+    "icon_color": "#9B5DE5"
+  },
+  {
+    "id": "inspire",
+    "name": "Inspire",
+    "cooldown": 38.0,
+    "desc": "Greatly boosts Attack Speed by +45% and grants 10% Lifesteal for 5 seconds.",
+    "effect_type": "inspire",
+    "icon_color": "#F2A638"
+  },
+  {
+    "id": "sprint",
+    "name": "Sprint",
+    "cooldown": 40.0,
+    "desc": "Cleanses slows and grants +45% Movement Speed for 5 seconds.",
+    "effect_type": "sprint",
+    "icon_color": "#4CC9F0"
+  },
+  {
+    "id": "flicker",
+    "name": "Flicker",
+    "cooldown": 45.0,
+    "desc": "Teleports a short distance in the facing direction instantly.",
+    "effect_type": "flicker",
+    "icon_color": "#F9C74F"
+  },
+  {
+    "id": "aegis_spell",
+    "name": "Aegis",
+    "cooldown": 42.0,
+    "desc": "Grants an immediate 650 HP protective shield for 4 seconds.",
+    "effect_type": "shield",
+    "icon_color": "#43AA8B"
+  }
+]

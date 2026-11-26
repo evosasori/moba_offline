@@ -1,0 +1,167 @@
+[
+  {
+    "id": "aegis_classic",
+    "hero_id": "aegis",
+    "name": "Iron Sentinel",
+    "tier": "Classic",
+    "price_bp": 0,
+    "price_diamonds": 0,
+    "owned_default": true,
+    "mesh_style": "standard",
+    "colors": { "primary": "#3E5C8A", "secondary": "#7B8CA6", "accent": "#D4AF37", "emissive": "#2A6FF0" }
+  },
+  {
+    "id": "aegis_elite",
+    "hero_id": "aegis",
+    "name": "Jade Guardian",
+    "tier": "Elite",
+    "price_bp": 18000,
+    "price_diamonds": 299,
+    "owned_default": false,
+    "mesh_style": "armored",
+    "colors": { "primary": "#1D6B57", "secondary": "#A7C7B7", "accent": "#F0C850", "emissive": "#3CF2B5" }
+  },
+  {
+    "id": "aegis_epic",
+    "hero_id": "aegis",
+    "name": "Celestial Titan",
+    "tier": "Epic",
+    "price_bp": 36000,
+    "price_diamonds": 699,
+    "owned_default": false,
+    "mesh_style": "celestial",
+    "colors": { "primary": "#1E2654", "secondary": "#E5ECFF", "accent": "#FFD859", "emissive": "#4AF0FF" }
+  },
+  {
+    "id": "kael_classic",
+    "hero_id": "kael",
+    "name": "Crimson Vanguard",
+    "tier": "Classic",
+    "price_bp": 0,
+    "price_diamonds": 0,
+    "owned_default": true,
+    "mesh_style": "standard",
+    "colors": { "primary": "#9E2A2B", "secondary": "#3C404D", "accent": "#E6B84C", "emissive": "#FF5238" }
+  },
+  {
+    "id": "kael_elite",
+    "hero_id": "kael",
+    "name": "Frostbound Blade",
+    "tier": "Elite",
+    "price_bp": 18000,
+    "price_diamonds": 299,
+    "owned_default": false,
+    "mesh_style": "armored",
+    "colors": { "primary": "#26547C", "secondary": "#C5E0F5", "accent": "#70E4FF", "emissive": "#57D9FF" }
+  },
+  {
+    "id": "kael_epic",
+    "hero_id": "kael",
+    "name": "Solar Sovereign",
+    "tier": "Epic",
+    "price_bp": 36000,
+    "price_diamonds": 699,
+    "owned_default": false,
+    "mesh_style": "celestial",
+    "colors": { "primary": "#6A1B1A", "secondary": "#F8E3B4", "accent": "#FFB703", "emissive": "#FF9500" }
+  },
+  {
+    "id": "lyra_classic",
+    "hero_id": "lyra",
+    "name": "Astral Novice",
+    "tier": "Classic",
+    "price_bp": 0,
+    "price_diamonds": 0,
+    "owned_default": true,
+    "mesh_style": "standard",
+    "colors": { "primary": "#4A327A", "secondary": "#C7B8EA", "accent": "#4ADEDE", "emissive": "#9D6BFF" }
+  },
+  {
+    "id": "lyra_elite",
+    "hero_id": "lyra",
+    "name": "Sakura Mystic",
+    "tier": "Elite",
+    "price_bp": 18000,
+    "price_diamonds": 299,
+    "owned_default": false,
+    "mesh_style": "armored",
+    "colors": { "primary": "#8F2D56", "secondary": "#F7D1E0", "accent": "#FF85A1", "emissive": "#FF6B9D" }
+  },
+  {
+    "id": "lyra_epic",
+    "hero_id": "lyra",
+    "name": "Starlight Empress",
+    "tier": "Epic",
+    "price_bp": 36000,
+    "price_diamonds": 699,
+    "owned_default": false,
+    "mesh_style": "celestial",
+    "colors": { "primary": "#142459", "secondary": "#E9F1FF", "accent": "#F9C74F", "emissive": "#4CC9F0" }
+  },
+  {
+    "id": "vex_classic",
+    "hero_id": "vex",
+    "name": "Gilded Ranger",
+    "tier": "Classic",
+    "price_bp": 0,
+    "price_diamonds": 0,
+    "owned_default": true,
+    "mesh_style": "standard",
+    "colors": { "primary": "#2A6041", "secondary": "#8C6D46", "accent": "#E6B84C", "emissive": "#6EEB83" }
+  },
+  {
+    "id": "vex_elite",
+    "hero_id": "vex",
+    "name": "Cyber Marksman",
+    "tier": "Elite",
+    "price_bp": 18000,
+    "price_diamonds": 299,
+    "owned_default": false,
+    "mesh_style": "armored",
+    "colors": { "primary": "#1B263B", "secondary": "#778DA9", "accent": "#00F5D4", "emissive": "#00BBF9" }
+  },
+  {
+    "id": "vex_epic",
+    "hero_id": "vex",
+    "name": "Phoenix Archer",
+    "tier": "Epic",
+    "price_bp": 36000,
+    "price_diamonds": 699,
+    "owned_default": false,
+    "mesh_style": "celestial",
+    "colors": { "primary": "#7A1C1C", "secondary": "#FFF1D0", "accent": "#FFAA00", "emissive": "#FF5400" }
+  },
+  {
+    "id": "nyx_classic",
+    "hero_id": "nyx",
+    "name": "Night Stalker",
+    "tier": "Classic",
+    "price_bp": 0,
+    "price_diamonds": 0,
+    "owned_default": true,
+    "mesh_style": "standard",
+    "colors": { "primary": "#262335", "secondary": "#4E4769", "accent": "#B388EB", "emissive": "#9D4EDD" }
+  },
+  {
+    "id": "nyx_elite",
+    "hero_id": "nyx",
+    "name": "Venom Phantom",
+    "tier": "Elite",
+    "price_bp": 18000,
+    "price_diamonds": 299,
+    "owned_default": false,
+    "mesh_style": "armored",
+    "colors": { "primary": "#16302B", "secondary": "#34594F", "accent": "#80ED99", "emissive": "#38B000" }
+  },
+  {
+    "id": "nyx_epic",
+    "hero_id": "nyx",
+    "name": "Void Reaper",
+    "tier": "Epic",
+    "price_bp": 36000,
+    "price_diamonds": 699,
+    "owned_default": false,
+    "mesh_style": "celestial",
+    "colors": { "primary": "#140F2D", "secondary": "#F2E9FF", "accent": "#FF4D6D", "emissive": "#C9184A" }
+  }
+]
